@@ -1,4 +1,5 @@
 Fundamentals of Computer Science -- Practical File
+
 Course Code: 26CSE0107  
 Programme: Bachelor of Engineering -- Computer Science &
 Engineering  
@@ -8,7 +9,9 @@ Roll Number: 2610990628
 Semester / Batch: 1st Semester, 2026  
 Faculty: Dr. Sunil Gupta
 ---
+
 About
+
 This repository documents the practical work covered in the
 Fundamentals of Computer Science practical file. It focuses on Linux
 fundamentals, C compilation, process and memory management, version
@@ -16,19 +19,20 @@ control, cloud computing, virtualization, and system performance
 monitoring.
 The practical file contains 13 experiments. The topics below follow the
 experiment index in the submitted document.
+
 Practical Experiments
 ---
                            No. Experiment / Topic    Coverage
 ---
                              1 Linux installation,   Installing and
-GCC and Makefile      configuring Linux in
-Oracle VirtualBox;
-GCC basics, compiling
-and running C
-programs, file
-timestamps, and
-automating builds
-with `make`.
+                              GCC and Makefile       configuring Linux in
+                                                     Oracle VirtualBox;
+                                                     GCC basics, compiling 
+                                                     and running C programs, 
+                                                     file timestamps, and
+                                                     automating builds
+                                                     with `make`.
+                                                     
                              2 Basic Linux commands  Navigation with `ls`
                                                      and `cd`; file
                                                      operations with `cp`,
